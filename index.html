@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lahif Enterprise - Premium logistics and delivery services provider in Gujarat. Specialized in last-mile, first-mile, and express delivery solutions with a dedicated fleet of 300+ riders.">
+    <meta name="keywords" content="logistics gujarat, delivery service vadodara, last mile delivery, first mile delivery, express delivery, lahif enterprise, fleet management">
+    <meta name="author" content="Lahif Enterprise">
+    <title>Lahif Enterprise | Premium Logistics & Delivery Services Gujarat</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar-container" id="navbar">
+        <div class="navbar-content">
+            <a href="#" class="logo-area">
+                <img src="assets/logo.jpg" alt="Lahif Enterprise Logo" class="brand-logo">
+                <span class="brand-name">Lahif Enterprise</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About Us</a>
+                <a href="#experience" class="nav-item">Client Portfolio</a>
+                <a href="#services" class="nav-item">Our Services</a>
+                <a href="#solutions" class="nav-item">Enterprise Solutions</a>
+                <a href="#contact" class="nav-item btn-nav">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-text-content reveal-on-scroll">
+                <span class="badge-tag"><i class="fa-solid fa-truck-fast"></i> Premium Logistics Network</span>
+                <h1>Guaranteed Delivery Solutions <span class="highlight">Across Gujarat</span></h1>
+                <p class="hero-subtitle">Providing efficient, highly scalable, and secure delivery logistics. Partnering with top-tier national brands to power their first-mile and last-mile operations.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Partner With Us</a>
+                    <a href="#experience" class="btn btn-secondary">Our Track Record</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal-on-scroll">
+                <div class="visual-card">
+                    <div class="visual-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <div class="visual-title">Gujarat Delivery Hubs</div>
+                    </div>
+                    <div class="visual-body">
+                        <!-- Dynamic representation of routes and locations in Gujarat -->
+                        <svg viewBox="0 0 400 300" class="gujarat-map-svg">
+                            <!-- Background map mesh lines -->
+                            <path d="M 50 50 Q 150 30 250 80 T 350 50" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2"/>
+                            <path d="M 20 180 Q 180 120 280 200 T 380 150" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2"/>
+                            <path d="M 100 280 Q 200 220 300 280" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2"/>
+                            
+                            <!-- Delivery path animation -->
+                            <path id="route-ahmedabad-vadodara" d="M 150 120 Q 220 130 250 190" fill="none" stroke="var(--primary)" stroke-width="3" stroke-dasharray="8,5" class="animated-path"/>
+                            <path id="route-vadodara-surat" d="M 250 190 Q 240 240 280 270" fill="none" stroke="var(--primary-light)" stroke-width="2.5" stroke-dasharray="6,4" class="animated-path"/>
+                            
+                            <!-- Key City Nodes -->
+                            <!-- Ahmedabad -->
+                            <g class="city-node" transform="translate(150,120)">
+                                <circle r="12" class="node-glow"/>
+                                <circle r="6" class="node-core"/>
+                                <text x="12" y="5" class="node-text">Ahmedabad</text>
+                            </g>
+                            <!-- Vadodara (HQ) -->
+                            <g class="city-node hq" transform="translate(250,190)">
+                                <circle r="16" class="node-glow"/>
+                                <circle r="8" class="node-core"/>
+                                <text x="16" y="5" class="node-text font-bold">Vadodara (HQ)</text>
+                            </g>
+                            <!-- Surat -->
+                            <g class="city-node" transform="translate(280,270)">
+                                <circle r="10" class="node-glow"/>
+                                <circle r="5" class="node-core"/>
+                                <text x="12" y="5" class="node-text">Surat</text>
+                            </g>
+                            <!-- Rajkot -->
+                            <g class="city-node" transform="translate(70,160)">
+                                <circle r="10" class="node-glow"/>
+                                <circle r="5" class="node-core"/>
+                                <text x="12" y="5" class="node-text">Rajkot</text>
+                            </g>
+                        </svg>
+                        
+                        <div class="live-status-bar">
+                            <span class="pulse-indicator"></span>
+                            <span class="status-msg">Active Fleet: 300+ Delivery Riders on Route</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counters Section -->
+    <section class="counters-section">
+        <div class="counters-container container">
+            <div class="counter-item reveal-on-scroll">
+                <div class="counter-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="counter-number" data-target="300">0</div>
+                <div class="counter-label">Active Delivery Riders</div>
+            </div>
+            <div class="counter-item reveal-on-scroll" data-delay="100">
+                <div class="counter-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <div class="counter-number" data-target="100">0</div>
+                <div class="counter-label">% Gujarat Coverage</div>
+            </div>
+            <div class="counter-item reveal-on-scroll" data-delay="200">
+                <div class="counter-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div class="counter-number" data-target="2">0</div>
+                <div class="counter-label">Years Avg. Client Retention</div>
+            </div>
+            <div class="counter-item reveal-on-scroll" data-delay="300">
+                <div class="counter-icon"><i class="fa-solid fa-handshake"></i></div>
+                <div class="counter-number" data-target="5">0</div>
+                <div class="counter-label">Major Logistics Partners</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">Who We Are</span>
+                <h2>About Lahif Enterprise</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-on-scroll">
+                    <p class="lead-text">Lahif Enterprise is a registered, highly reputable logistics and fleet management company establishing a robust network across Gujarat.</p>
+                    <p>Headquartered in Vadodara, we serve as the critical final link in the supply chain for leading retail, e-commerce, and food service businesses. We specialize in managing, mobilizing, and optimizing rider fleets to ensure high-speed, secure, and cost-effective dispatch services.</p>
+                    
+                    <div class="legal-badge-card">
+                        <div class="badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="badge-text">
+                            <h3>GST Registered Enterprise</h3>
+                            <p class="gst-number">GSTIN: 24IUPM2002J2ZA</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-cards-grid reveal-on-scroll">
+                    <div class="feature-small-card">
+                        <div class="card-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+                        <h3>Gujarat-Wide Network</h3>
+                        <p>Complete operational footprint in major cities and rural nodes across Gujarat.</p>
+                    </div>
+                    <div class="feature-small-card">
+                        <div class="card-icon"><i class="fa-solid fa-route"></i></div>
+                        <h3>Optimized Routes</h3>
+                        <p>Experienced supervisors managing daily rider dispatches for efficiency.</p>
+                    </div>
+                    <div class="feature-small-card">
+                        <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3>Compliance & Integrity</h3>
+                        <p>Strict verification, statutory compliance, and transparent rider payouts.</p>
+                    </div>
+                    <div class="feature-small-card">
+                        <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Scalability</h3>
+                        <p>Ability to rapidly scale rider strength by 50%+ during festive and peak seasons.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Portfolio / Experience Section -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">Track Record</span>
+                <h2>Proven Work Experience & Clients</h2>
+                <p class="section-desc">We have successfully managed extensive delivery operations for some of the biggest names in food, retail, and e-commerce.</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="client-grid">
+                <!-- Domino's -->
+                <div class="client-card reveal-on-scroll">
+                    <div class="client-banner dominos-theme">
+                        <i class="fa-solid fa-pizza-slice client-icon-banner"></i>
+                        <span class="client-badge">Food Delivery</span>
+                    </div>
+                    <div class="client-content">
+                        <h3>Domino's</h3>
+                        <p class="client-location"><i class="fa-solid fa-map-pin"></i> All Gujarat operations</p>
+                        <div class="client-stats">
+                            <div class="stat-bubble">
+                                <span class="stat-num">110+</span>
+                                <span class="stat-lbl">Active Riders</span>
+                            </div>
+                            <div class="stat-bubble">
+                                <span class="stat-num">2 Yrs</span>
+                                <span class="stat-lbl">Duration</span>
+                            </div>
+                        </div>
+                        <p class="client-description">Managed highly time-sensitive last-mile food delivery operations, ensuring strict adherence to the 30-minute delivery promise while maintaining safety compliance.</p>
+                    </div>
+                </div>
+
+                <!-- Zepto -->
+                <div class="client-card reveal-on-scroll">
+                    <div class="client-banner zepto-theme">
+                        <i class="fa-solid fa-basket-shopping client-icon-banner"></i>
+                        <span class="client-badge">Q-Commerce</span>
+                    </div>
+                    <div class="client-content">
+                        <h3>Zepto</h3>
+                        <p class="client-location"><i class="fa-solid fa-map-pin"></i> Gujarat Dark Stores</p>
+                        <div class="client-stats">
+                            <div class="stat-bubble">
+                                <span class="stat-num">44+</span>
+                                <span class="stat-lbl">Active Riders</span>
+                            </div>
+                            <div class="stat-bubble">
+                                <span class="stat-num">1.5 Yrs</span>
+                                <span class="stat-lbl">Duration</span>
+                            </div>
+                        </div>
+                        <p class="client-description">Supported rapid ultra-fast grocery delivery services from micro-warehouses (dark stores) with dedicated round-the-clock rider shifts and real-time scheduling.</p>
+                    </div>
+                </div>
+
+                <!-- Ecom Express -->
+                <div class="client-card reveal-on-scroll">
+                    <div class="client-banner ecom-theme">
+                        <i class="fa-solid fa-box-open client-icon-banner"></i>
+                        <span class="client-badge">E-Commerce</span>
+                    </div>
+                    <div class="client-content">
+                        <h3>Ecom Express</h3>
+                        <p class="client-location"><i class="fa-solid fa-map-pin"></i> All Gujarat Hubs</p>
+                        <div class="client-stats">
+                            <div class="stat-bubble">
+                                <span class="stat-num">135+</span>
+                                <span class="stat-lbl">Riders Managed</span>
+                            </div>
+                            <div class="stat-bubble">
+                                <span class="stat-num">2 Yrs</span>
+                                <span class="stat-lbl">Track Record</span>
+                            </div>
+                        </div>
+                        <p class="client-description">Managed a massive scale fleet of 135 riders for general e-commerce shipping, handling COD collection, bulky deliveries, and returns across rural and urban centers.</p>
+                    </div>
+                </div>
+
+                <!-- XpressBees -->
+                <div class="client-card reveal-on-scroll">
+                    <div class="client-banner xpressbees-theme">
+                        <i class="fa-solid fa-truck-moving client-icon-banner"></i>
+                        <span class="client-badge">E-Commerce / RTO</span>
+                    </div>
+                    <div class="client-content">
+                        <h3>XpressBees</h3>
+                        <p class="client-location"><i class="fa-solid fa-map-pin"></i> Gujarat & Ahmedabad FM/RTO</p>
+                        <div class="client-stats">
+                            <div class="stat-bubble">
+                                <span class="stat-num">28+</span>
+                                <span class="stat-lbl">Gujarat Riders</span>
+                            </div>
+                            <div class="stat-bubble">
+                                <span class="stat-num">1 Yr +</span>
+                                <span class="stat-lbl">Multi-Project</span>
+                            </div>
+                        </div>
+                        <p class="client-description">Provided flexible delivery fleets for e-commerce dispatches in Gujarat, alongside a dedicated 10-month First-Mile (FM) and Return-to-Origin (RTO) operation in Ahmedabad.</p>
+                    </div>
+                </div>
+
+                <!-- Blue Dart -->
+                <div class="client-card reveal-on-scroll">
+                    <div class="client-banner bluedart-theme">
+                        <i class="fa-solid fa-plane-departure client-icon-banner"></i>
+                        <span class="client-badge">Express Logistics</span>
+                    </div>
+                    <div class="client-content">
+                        <h3>Blue Dart</h3>
+                        <p class="client-location"><i class="fa-solid fa-map-pin"></i> Regional Delivery Nodes</p>
+                        <div class="client-stats">
+                            <div class="stat-bubble">
+                                <span class="stat-num">Active</span>
+                                <span class="stat-lbl">Premium Fleet</span>
+                            </div>
+                            <div class="stat-bubble">
+                                <span class="stat-num">6 Mos</span>
+                                <span class="stat-lbl">Project Exp</span>
+                            </div>
+                        </div>
+                        <p class="client-description">Supported premium priority shipping, documents, and high-value package distribution under strict SLA requirements for express deliveries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">What We Do</span>
+                <h2>Our Services & Solutions</h2>
+                <p class="section-desc">Tailored supply chain and logistics services built to optimize speed, accuracy, and operational costs.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Last-mile Delivery -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Last-Mile Delivery</h3>
+                    <p>Getting your product from the local hub straight to the customer's doorstep. We guarantee speed, professional riders, and seamless handoffs.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> Direct-to-Consumer (D2C) focus</li>
+                        <li><i class="fa-solid fa-check"></i> Cash on Delivery (COD) handling</li>
+                        <li><i class="fa-solid fa-check"></i> High customer satisfaction</li>
+                    </ul>
+                </div>
+
+                <!-- First-mile Delivery -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-warehouse"></i></div>
+                    <h3>First-Mile & RTO Services</h3>
+                    <p>Picking up products from manufacturers, distributors, or dark stores and routing them to major distribution hubs, including reverse logistics management.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> Bulk sorting and pick-up</li>
+                        <li><i class="fa-solid fa-check"></i> Return-to-Origin (RTO) management</li>
+                        <li><i class="fa-solid fa-check"></i> Hub-to-Hub transit support</li>
+                    </ul>
+                </div>
+
+                <!-- Express Delivery -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Express Delivery</h3>
+                    <p>Priority delivery systems designed for grocery, food, medicine, and critical business documents with optimized transit times.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> Q-Commerce (10-30 min) ready</li>
+                        <li><i class="fa-solid fa-check"></i> Same-day local delivery</li>
+                        <li><i class="fa-solid fa-check"></i> Dedicated priority riders</li>
+                    </ul>
+                </div>
+
+                <!-- Flexible & Scalable Solutions -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+                    <h3>Scalable Solutions</h3>
+                    <p>Flexible fleet management that adapts to your daily demand fluctuations, weekend spikes, and major festive sales without overhead issues.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> On-demand rider allocation</li>
+                        <li><i class="fa-solid fa-check"></i> Zero recruitment overhead for partners</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 supervisor support</li>
+                    </ul>
+                </div>
+
+                <!-- Real-time Tracking -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Real-time Tracking Support</h3>
+                    <p>Riders equipped with advanced GPS integration, allowing clients to monitor transit routes, live status updates, and accurate ETAs.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> API-friendly rider integrations</li>
+                        <li><i class="fa-solid fa-check"></i> Instant digital Proof of Delivery (POD)</li>
+                        <li><i class="fa-solid fa-check"></i> Route optimization engines</li>
+                    </ul>
+                </div>
+
+                <!-- Competitive Pricing -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Competitive Pricing</h3>
+                    <p>Transparent rates, customizable contracts, and volume-based pricing that delivers maximum value while keeping delivery costs optimized.</p>
+                    <ul class="service-bullets">
+                        <li><i class="fa-solid fa-check"></i> Simple, tier-based payout structures</li>
+                        <li><i class="fa-solid fa-check"></i> Cost-per-delivery or hourly rates</li>
+                        <li><i class="fa-solid fa-check"></i> Zero hidden fees</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise Solutions / Partnership Pitch Section -->
+    <section class="solutions-section" id="solutions">
+        <div class="container">
+            <div class="solutions-wrapper">
+                <div class="solutions-text reveal-on-scroll">
+                    <span class="section-tag invert">Enterprise Solutions</span>
+                    <h2>Need a Reliable Fleet Partner?</h2>
+                    <p>We provide highly customized logistics and fleet management solutions designed for large-scale corporate partners, e-commerce giants, and hyper-local grocery applications (such as Delhivery, Zepto, and other tier-1 networks).</p>
+                    
+                    <div class="pitch-highlights">
+                        <div class="pitch-item">
+                            <div class="pitch-icon"><i class="fa-solid fa-shield-check"></i></div>
+                            <div>
+                                <h4>Dedicated Fleet Allocation</h4>
+                                <p>Riders exclusively assigned to your hubs, ensuring maximum brand compliance and service levels.</p>
+                            </div>
+                        </div>
+                        <div class="pitch-item">
+                            <div class="pitch-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                            <div>
+                                <h4>Flexible Slots & Dispatch Routing</h4>
+                                <p>Operational hours aligned to your demand window, whether early morning grocery drops or late-night food delivery.</p>
+                            </div>
+                        </div>
+                        <div class="pitch-item">
+                            <div class="pitch-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div>
+                                <h4>Operational Transparency</h4>
+                                <p>Detailed performance sheets, SLA compliance scorecards, and daily reporting metrics.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pitch-cta">
+                        <a href="#contact" class="btn btn-primary btn-light">Let's Discuss Partnership</a>
+                    </div>
+                </div>
+                
+                <div class="solutions-visual reveal-on-scroll">
+                    <div class="stats-card-premium">
+                        <h3>Our Operational Pillars</h3>
+                        <div class="pillar-row">
+                            <span class="pillar-name">Rider Retention Rate</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 92%"></div>
+                            </div>
+                            <span class="pillar-val">92%</span>
+                        </div>
+                        <div class="pillar-row">
+                            <span class="pillar-name">SLA Adherence</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 98.5%"></div>
+                            </div>
+                            <span class="pillar-val">98.5%</span>
+                        </div>
+                        <div class="pillar-row">
+                            <span class="pillar-name">Fleet Health & Safety</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 95%"></div>
+                            </div>
+                            <span class="pillar-val">95%</span>
+                        </div>
+                        <div class="pillar-row">
+                            <span class="pillar-name">On-Time Performance</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 97%"></div>
+                            </div>
+                            <span class="pillar-val">97%</span>
+                        </div>
+                        
+                        <div class="operational-quote">
+                            <p>"With our deep roots in Vadodara and a tested logistics network throughout Gujarat, we offer businesses instant scale and reliable feet-on-street."</p>
+                            <span class="quote-author">— Yusuf Mulla, Founder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">Get in Touch</span>
+                <h2>Contact Lahif Enterprise</h2>
+                <p class="section-desc">Reach out to us to schedule fleet allocation, request rates, or discuss partnership opportunities.</p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info Panel -->
+                <div class="contact-info-panel reveal-on-scroll">
+                    <h3>Contact Information</h3>
+                    <p>Have questions about scaling your deliveries? Connect with our management team directly.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text">
+                                <span>Phone Number</span>
+                                <a href="tel:+919067404080">+91 90674 04080</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-text">
+                                <span>Email Address</span>
+                                <a href="mailto:yusufmulla71@gmail.com">yusufmulla71@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text">
+                                <span>Corporate Office Address</span>
+                                <p>A-12, Milan Tenament, Subedar Compound,<br>Opp-Akota Police Line, Akota Road,<br>Akota, Vadodara, Gujarat - 390020</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-file-invoice"></i></div>
+                            <div class="info-text">
+                                <span>GST Identification</span>
+                                <p class="gst-num-large">24IUPM2002J2ZA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business hours/Quick response message -->
+                    <div class="response-assurance">
+                        <i class="fa-solid fa-clock"></i>
+                        <p>We typically reply to enterprise inquiries within 2 hours during active business hours.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form Panel -->
+                <div class="contact-form-panel reveal-on-scroll">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" required placeholder="E.g. Rajesh Kumar">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" required placeholder="E.g. rajesh@company.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="E.g. +91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Required</label>
+                                <select id="service">
+                                    <option value="last-mile">Last-mile Delivery Fleet</option>
+                                    <option value="first-mile">First-mile & Hub logistics</option>
+                                    <option value="express">Express Courier & Q-Commerce</option>
+                                    <option value="custom">Custom Partnership / Fleet Booking</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message / Requirements *</label>
+                            <textarea id="message" rows="5" required placeholder="Describe your business logistics requirements, volume size, and areas of service..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span>Send Inquiry</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map representation section -->
+    <section class="map-visual-section">
+        <div class="map-visual-container">
+            <!-- Simulated interactive operational map overlay -->
+            <div class="map-overlay-card">
+                <h3>Our Headquarters</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Akota, Vadodara, Gujarat</p>
+                <p>Located in the commercial heart of Vadodara, enabling rapid fleet deployment and efficient management response across all sectors.</p>
+                <a href="https://maps.google.com/?q=A-12,+Milan+Tenament,+Subedar+Compound,+Opp-Akota+Police+Line,+Akota+Road,+Akota,+Vadodara-390020" target="_blank" rel="noopener" class="map-link-btn">
+                    <span>Open in Google Maps</span> <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-area">
+        <div class="container footer-grid">
+            <div class="footer-col branding-col">
+                <a href="#" class="logo-area">
+                    <img src="assets/logo.jpg" alt="Lahif Enterprise Logo" class="brand-logo">
+                    <span class="brand-name">Lahif Enterprise</span>
+                </a>
+                <p class="footer-about-text">Reliable first and last-mile logistics partner. Connecting businesses, warehouses, and customers seamlessly across Gujarat.</p>
+                <p class="footer-gst"><i class="fa-solid fa-file-invoice"></i> GSTIN: 24IUPM2002J2ZA</p>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h3>Quick Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#experience">Client Portfolio</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#solutions">Enterprise Solutions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact Details</h3>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+919067404080">+91 90674 04080</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:yusufmulla71@gmail.com">yusufmulla71@gmail.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>A-12, Milan Tenament, Subedar Compound, Opp-Akota Police Line, Akota Road, Akota, Vadodara-390020</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container bottom-content">
+                <p>&copy; 2026 Lahif Enterprise. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--primary);"></i> for Logistics Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
